@@ -1,0 +1,277 @@
+5
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Max Verstappen — Unstoppable</title>
+    <!-- Fonts: Orbitron for numbers/headings, Inter for readable text -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- Loading Screen -->
+    <div id="loading" class="loading-screen">
+        <div class="loading-content">
+            <h1 class="loading-text">MV1</h1>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg"
+            style="background-image: url('images/wp10871775-max-verstappen-2022-wallpapers.jpg');">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-subtitle gs-reveal">4X WORLD CHAMPION</h2>
+            <h1 class="hero-title gs-reveal">MAX VERSTAPPEN<br><span class="accent">— UNSTOPPABLE</span></h1>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">SCROLL TO IGNITE</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- Stats Dashboard -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-value" data-target="4">0</h3>
+                    <p class="stat-label">World Championships</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-value" data-target="71">0</h3>
+                    <p class="stat-label">Race Wins</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-value" data-target="48">0</h3>
+                    <p class="stat-label">Pole Positions</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-value" data-target="3452">0</h3>
+                    <p class="stat-label">Total Points</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-time Next Race -->
+    <section class="next-race" id="next-race">
+        <div class="container">
+            <div class="race-wrapper flex-column">
+                <h2 class="section-title">UPCOMING GRAND PRIX</h2>
+                <div class="race-card glass-panel" id="race-card">
+                    <div class="race-info">
+                        <span class="race-tag">NEXT RACE</span>
+                        <h3 id="race-name" class="race-name">Loading...</h3>
+                        <p id="race-circuit" class="race-circuit">Fetching Circuit...</p>
+                        <p id="race-date" class="race-date">Date: --/--/----</p>
+                    </div>
+                </div>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-wrapper">
+                    <div class="countdown-box"><span id="cd-days">00</span><span class="cd-label">DAYS</span></div>
+                    <div class="countdown-box"><span id="cd-hours">00</span><span class="cd-label">HOURS</span></div>
+                    <div class="countdown-box"><span id="cd-mins">00</span><span class="cd-label">MINS</span></div>
+                    <div class="countdown-box"><span id="cd-secs">00</span><span class="cd-label">SECS</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Speedometer -->
+    <section class="interactive" id="interactive">
+        <div class="container interactive-container">
+            <div class="speed-content">
+                <h2 class="section-title">PURE <span class="accent-red">VELOCITY</span></h2>
+                <p>Feel the G-Force. Scroll down to accelerate.</p>
+            </div>
+            <div class="speedometer">
+                <div class="speedometer-dial">
+                    <div class="needle" id="speed-needle"></div>
+                    <div class="center-pin"></div>
+                    <div class="speed-value"><span id="speed-text">0</span> KM/H</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Car Specifications -->
+    <section class="car-stats" id="car-stats" style="padding: 6rem 0; background: var(--bg-light);">
+        <div class="container">
+            <h2 class="section-title text-center" style="display: block;">RB22 SPECIFICATIONS</h2>
+            <div class="stats-grid car-specs-grid"
+                style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-top: 3rem;">
+                <div class="stat-card glass-panel" style="padding: 2rem; border-top: 3px solid var(--primary-red);">
+                    <h3 class="accent-red text-xl"
+                        style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 0.5rem;">Power Unit
+                    </h3>
+                    <p style="color: var(--text-muted);">Red Bull Ford Powertrains DM01 1.6L V6 Turbo Hybrid</p>
+                </div>
+                <div class="stat-card glass-panel" style="padding: 2rem; border-top: 3px solid var(--primary-red);">
+                    <h3 class="accent-red text-xl"
+                        style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 0.5rem;">Chassis</h3>
+                    <p style="color: var(--text-muted);">Carbon-fiber composite monocoque</p>
+                </div>
+                <div class="stat-card glass-panel" style="padding: 2rem; border-top: 3px solid var(--primary-red);">
+                    <h3 class="accent-red text-xl"
+                        style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 0.5rem;">Weight</h3>
+                    <p style="color: var(--text-muted);">770 kg (Minimum regulation)</p>
+                </div>
+                <div class="stat-card glass-panel" style="padding: 2rem; border-top: 3px solid var(--primary-red);">
+                    <h3 class="accent-red text-xl"
+                        style="font-family: var(--font-heading); font-size: 1.5rem; margin-bottom: 0.5rem;">Aerodynamics
+                    </h3>
+                    <p style="color: var(--text-muted);">Active aero with movable wings</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Red Bull Car Showcase -->
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <h2 class="section-title text-center">THE RB MACHINES</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/pexels-jonathanborba-29252126.jpg"
+                        alt="RB Car 1" loading="lazy">
+                    <div class="item-overlay"><span>RB20 DOMINANCE</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pexels-mauricio-krupka-buendia-1141363850-29817501.jpg"
+                        alt="RB Car 2" loading="lazy">
+                    <div class="item-overlay"><span>PRECISION ENGINEERING</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pexels-muhammed-abasov-789288188-19417092.jpg"
+                        alt="RB Car 3" loading="lazy">
+                    <div class="item-overlay"><span>MAXIMUM ATTAQUE</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline" id="timeline">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">CAREER JOURNEY</h2>
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <h3>2015</h3>
+                        <h4>The Debut</h4>
+                        <p>Youngest driver ever to compete in Formula 1 at 17 years old.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel">
+                        <h3>2016</h3>
+                        <h4>First Victory</h4>
+                        <p>Wins the Spanish GP on his Red Bull debut, becoming the youngest race winner.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel accent-border">
+                        <h3 class="accent-gold">2021</h3>
+                        <h4>World Champion</h4>
+                        <p>Clinches his first World Championship in an unforgettable Abu Dhabi finale.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-panel accent-border">
+                        <h3 class="accent-gold">2022-2024</h3>
+                        <h4>The Era of Dominance</h4>
+                        <p>Shattering records with unparalleled consistency and consecutive World Titles.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="achievements-grid">
+                <div class="achieve-card glass-panel">
+                    <div class="icon">🏆</div>
+                    <h3>Most Wins in a Season</h3>
+                    <p>19 Wins (2023)</p>
+                </div>
+                <div class="achieve-card glass-panel">
+                    <div class="icon">🚀</div>
+                    <h3>Consecutive Wins</h3>
+                    <p>10 Consecutive (Record)</p>
+                </div>
+                <div class="achieve-card glass-panel">
+                    <div class="icon">⭐</div>
+                    <h3>Most Hat-Tricks</h3>
+                    <p>Pole, Win, Fastest Lap</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Highlights -->
+    <section class="videos" id="videos">
+        <div class="container">
+            <h2 class="section-title text-center">2021 TITLE DECIDER</h2>
+            <div class="video-grid">
+                <a href="https://www.youtube.com/results?search_query=Formula+1+2021+Abu+Dhabi+Grand+Prix+Highlights" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
+                    <div class="video-wrapper glass-panel" style="display: flex; align-items: center; justify-content: center; height: 400px; padding: 0; background: url('images/wp10871775-max-verstappen-2022-wallpapers.jpg') center/cover; position: relative; border: 2px solid var(--accent-gold); cursor: pointer; transition: transform 0.3s ease;">
+                        <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.6); transition: all 0.3s ease;" onmouseover="this.style.background='rgba(0,0,0,0.4)'; this.parentElement.style.transform='scale(1.02)';" onmouseout="this.style.background='rgba(0,0,0,0.6)'; this.parentElement.style.transform='scale(1)';"></div>
+                        <div style="position: relative; z-index: 2; text-align: center; color: white;">
+                            <div style="font-size: 5rem; color: var(--primary-red); margin-bottom: 1rem; text-shadow: 0 0 20px rgba(220,0,0,0.8);">▶</div>
+                            <h3 style="font-family: var(--font-heading); font-size: 1.5rem; text-transform: uppercase; margin-bottom: 5px;">Watch 2021 Abu Dhabi Highlights</h3>
+                            <p style="color: var(--accent-yellow); font-weight: 600;">Opens on YouTube (Fixes playback error)</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <footer class="final-cta" id="cta">
+        <div class="cta-bg"></div>
+        <div class="container text-center cta-content">
+            <h2 class="cta-title">THE ERA OF DOMINANCE CONTINUES...</h2>
+            <a href="#hero" class="btn-primary">BACK TO START</a>
+        </div>
+        <div class="footer-bar">
+            <p>Designed for velocity. © 2026</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
